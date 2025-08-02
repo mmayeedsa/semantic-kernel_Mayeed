@@ -6,6 +6,7 @@ import asyncio
 import time
 from dotenv import load_dotenv
 
+
 kernel = Kernel()
 
 load_dotenv()
